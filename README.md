@@ -1,4 +1,4 @@
-# montazh-start — площадка для ИИ-монтажа
+# ii-montazher — площадка для ИИ-монтажа
 
 Одна ссылка, и компьютер готов к монтажу роликов через Claude Code. Mac, Windows, Linux.
 Без пароля и без прав администратора: всё ставится внутрь твоей папки, в `.montazh/`.
@@ -38,9 +38,9 @@
 1. Работай в текущей папке пользователя (его «ИИ-отдел»). Ничего не ставь в систему и не проси пароль.
 2. Определи систему и запусти одну команду **в фоне** (она долгая, 5–15 минут; не обрывай её):
    - **Mac или Linux:**
-     `curl -LsSf https://raw.githubusercontent.com/rakhmanovdigital/montazh-start/main/install.sh | bash`
+     `curl -LsSf https://raw.githubusercontent.com/rakhmanovdigital/ii-montazher/main/install.sh | bash`
    - **Windows (PowerShell):**
-     `powershell -ExecutionPolicy Bypass -c "irm https://raw.githubusercontent.com/rakhmanovdigital/montazh-start/main/install.ps1 | iex"`
+     `powershell -ExecutionPolicy Bypass -c "irm https://raw.githubusercontent.com/rakhmanovdigital/ii-montazher/main/install.ps1 | iex"`
 3. Пока идёт установка, коротко скажи пользователю, что ждать нормально.
 4. В конце покажи итоговую табличку простым русским языком: что встало (✓), что по желанию (·), чего не хватает (⚠).
    - ⚠ есть → перезапусти ту же команду. Не помогло → покажи пользователю текст ошибки и предложи следующий шаг.

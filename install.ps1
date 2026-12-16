@@ -1,6 +1,6 @@
 # Площадка монтажа для Windows. Без прав администратора: всё ставится в папку .montazh текущей папки.
 $ErrorActionPreference = "Stop"
-$Raw = if ($env:MONTAZH_RAW) { $env:MONTAZH_RAW } else { "https://raw.githubusercontent.com/rakhmanovdigital/montazh-start/main" }
+$Raw = if ($env:MONTAZH_RAW) { $env:MONTAZH_RAW } else { "https://raw.githubusercontent.com/rakhmanovdigital/ii-montazher/main" }
 New-Item -ItemType Directory -Force -Path ".montazh" | Out-Null
 
 $uv = (Get-Command uv -ErrorAction SilentlyContinue).Source

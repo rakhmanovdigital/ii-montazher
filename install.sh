@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Площадка монтажа для Mac и Linux. Без пароля: всё ставится в папку .montazh текущей папки.
 set -e
-RAW="${MONTAZH_RAW:-https://raw.githubusercontent.com/rakhmanovdigital/montazh-start/main}"
+RAW="${MONTAZH_RAW:-https://raw.githubusercontent.com/rakhmanovdigital/ii-montazher/main}"
 mkdir -p .montazh
 
 UV_BIN="$(command -v uv 2>/dev/null || true)"

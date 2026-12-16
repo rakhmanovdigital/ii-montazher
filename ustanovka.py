@@ -168,7 +168,7 @@ def write_notes(paths: dict) -> None:
     }
     (M / "instrumenty.json").write_text(json.dumps(info, ensure_ascii=False, indent=2), encoding="utf-8")
     block = (
-        "\n## Площадка монтажа (поставлено montazh-start)\n"
+        "\n## Площадка монтажа (поставлено ii-montazher)\n"
         f"- Компьютер: {OS_NAME}. Инструменты лежат в `.montazh/`, пути — `.montazh/instrumenty.json`.\n"
         f"- Python для монтажа: `{py}` (numpy, OpenCV, Pillow, faster-whisper, yt-dlp, Playwright).\n"
         f"- ffmpeg: `{paths.get('ffmpeg', '')}`, ffprobe: `{paths.get('ffprobe', '')}`.\n"
