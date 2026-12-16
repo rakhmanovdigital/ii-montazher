@@ -38,6 +38,10 @@ PAKETY = [
     ("playwright", "рисует титры, плашки и графику через браузер"),
     ("static-ffmpeg", "ffmpeg — резка, склейка, звук, экспорт"),
 ]
+# Совместимые версии. faster-whisper 1.2 читает файлы через PyAV, а PyAV 19 убрал нужный ему
+# параметр (metadata_errors) — расшифровка падала. Держим PyAV ниже 19, пока faster-whisper не обновится.
+ZAMKI = ["av<19"]
+
 PAKETY_DOP = [
     ("mediapipe", "вырезать человека из кадра (текст за спиной)"),
 ]
@@ -80,13 +84,24 @@ def pip_install(pkgs: list[str]) -> subprocess.CompletedProcess:
 
 def install_packages() -> None:
     say("• Ставлю программы для монтажа (3–10 минут, это нормально)…")
-    r = pip_install([p for p, _ in PAKETY])
+    r = pip_install([p for p, _ in PAKETY] + ZAMKI)
     if r.returncode != 0:
         say(r.stderr[-1500:])
     for p, why in PAKETY_DOP:
         r2 = pip_install([p])
         if r2.returncode != 0:
             say(f"  (по желанию) {p} не встал на этот компьютер — монтажу не мешает")
+
+
+def fix_versions() -> bool:
+    """Проверить совместимость PyAV для расшифровки; несовместимая — поставить нужную (и при --check)."""
+    code = "import av,sys; sys.exit(0 if int(av.__version__.split('.')[0]) < 19 else 3)"
+    r = run([PY, "-c", code])
+    if r.returncode == 3:
+        say("• Чиню версию PyAV для расшифровки речи…")
+        pip_install(ZAMKI)
+        r = run([PY, "-c", code])
+    return r.returncode == 0
 
 
 def has(module: str) -> bool:
@@ -220,6 +235,7 @@ def main() -> None:
 
     for mod, (pkg, why) in zip(["numpy", "cv2", "PIL", "faster_whisper", "yt_dlp", "playwright"], PAKETY):
         mark(has(mod), pkg, why)
+    mark(fix_versions(), "PyAV < 19", "совместим с faster-whisper (расшифровка не падает)")
     mark(True if has("mediapipe") else None, "mediapipe", PAKETY_DOP[0][1] + " (по желанию)")
 
     paths = setup_ffmpeg() if not check_only else json.loads((M / "instrumenty.json").read_text("utf-8")) if (M / "instrumenty.json").exists() else setup_ffmpeg()

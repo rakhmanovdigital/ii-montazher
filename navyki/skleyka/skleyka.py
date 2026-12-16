@@ -36,6 +36,7 @@ HOP = 0.01              # шаг анализа громкости, сек
 FADE = 0.012            # микро-переход по звуку на каждой склейке, сек
 DUBL_OKNO = 20.0        # дубль ищем в пределах стольких секунд
 FILLER_RE = re.compile(r"^(э+м*|м+|хм+|ээм+)$")
+SVYAZKI = {"так", "ну", "вот", "и", "короче", "значит", "типа", "а"}
 
 
 # ---------- где что лежит ----------
@@ -245,8 +246,11 @@ def plan_cuts(words: list[dict], db: np.ndarray, dur: float, pauza: float, zapas
     real = [i for i, w in enumerate(words) if w["why"] is None and w["n"]]
     dub_groups = []
     if dubli:
-        for a, b in find_dubli(words, real):
-            ids = real[a:b]
+        # связки («так», «ну», «вот», «и») при сравнении дублей пропускаем:
+        # «создаём новую папку, называем её…» = «Так, создаём новую папку и называем её…»
+        core = [i for i in real if words[i]["n"] not in SVYAZKI]
+        for a, b in find_dubli(words, core):
+            ids = [r for r in real if core[a] <= r < core[b]]
             for i in ids:
                 words[i]["why"] = "dubl"
             dub_groups.append(ids)
@@ -268,7 +272,7 @@ def plan_cuts(words: list[dict], db: np.ndarray, dur: float, pauza: float, zapas
     def ext_end(t, limit):
         lim, k = min(t + 0.4, limit), fr(t)
         end = t
-        while k * HOP < lim:
+        while k * HOP < lim and k < nfr:
             if voiced[k]:
                 end = (k + 1) * HOP
                 k += 1
@@ -311,8 +315,13 @@ def plan_cuts(words: list[dict], db: np.ndarray, dur: float, pauza: float, zapas
             b = ext_start(w["s"], lim_b)
             if removed:
                 why = "dubl" if any(x["why"] == "dubl" for x in removed) else "filler"
-                if b - a > 2 * zapas + 0.04:
-                    cuts.append((a + zapas, b - zapas, why))
+                # край выреза — в стыке между оставленным и вырезанным словом, не глубже:
+                # при быстрой речи (тишины нет) запас уходил в чужое слово — слышался обрывок
+                r0, r1 = removed[0]["s"], removed[-1]["e"]
+                cs = (a + r0) / 2 if r0 - a < 2 * zapas else a + zapas
+                ce = (r1 + b) / 2 if b - r1 < 2 * zapas else b - zapas
+                if ce - cs > 0.1:
+                    cuts.append((cs, ce, why))
             elif b - a > pauza:
                 cuts.append((a + zapas, b - zapas, "pause"))
         prev_end = w["e"]
