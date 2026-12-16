@@ -27,7 +27,13 @@
 | mediapipe (по желанию) | вырезать человека из кадра |
 | Папки «Исходники», «Референсы», «Готовые видео» | куда класть свои видео и куда приходит готовое |
 
-Скиллов и сотрудников здесь нет — только площадка. Монтажёра добавим на следующих уроках.
+Сама площадка — без навыков. Навыки ставятся отдельно, по урокам:
+
+| Урок | Что написать Claude | Что появится |
+|---|---|---|
+| 2 | «установи склейщика» | навык **склейщик**: убирает паузы, «э-э» и неудачные дубли, склеивает без щелчков |
+
+**Урок 2:** напиши Claude «установи склейщика».
 
 ---
 
@@ -49,6 +55,22 @@
    используй их: Python из `.montazh/venv`, ffmpeg из `.montazh/bin`.
 6. Проверка позже: `uv run --python 3.12 --no-project .montazh/ustanovka.py --check`
    (uv лежит в `~/.local/bin/uv`, если его нет в PATH).
+
+## Для Claude: как установить навык (склейщик и другие)
+
+Тебя попросили «установи склейщика» (или другой навык из этого репозитория). Навыки лежат в папке `navyki/`.
+Площадка уже должна стоять (есть `.montazh/instrumenty.json`); нет — сначала поставь её, как выше.
+
+1. Скопируй папку навыка `navyki/skleyka` в `.claude/skills/skleyka/` папки ученика — файлы `SKILL.md` и `skleyka.py`:
+   - **Mac или Linux:**
+     `mkdir -p .claude/skills/skleyka && for f in SKILL.md skleyka.py; do curl -LsSf https://raw.githubusercontent.com/rakhmanovdigital/ii-montazher/main/navyki/skleyka/$f -o .claude/skills/skleyka/$f; done`
+   - **Windows (PowerShell):**
+     `New-Item -ItemType Directory -Force .claude\skills\skleyka | Out-Null; foreach ($f in 'SKILL.md','skleyka.py') { irm https://raw.githubusercontent.com/rakhmanovdigital/ii-montazher/main/navyki/skleyka/$f -OutFile .claude\skills\skleyka\$f }`
+   - Если репозиторий уже скачан на компьютер — просто скопируй папку.
+2. Скажи ученику простыми словами, как пользоваться:
+   «Положи видео в папку „Исходники“ и напиши: „склей видео“ (или „убери паузы“, „вырежи дубли“).
+   Готовое появится в „Готовые видео“, рядом — отчёт: сколько было, сколько стало и что вырезано».
+3. Если в `.env` есть `DEEPGRAM_API_KEY` — склейщик расшифровывает через Deepgram, иначе бесплатно на компьютере.
 
 ## Лицензия
 MIT.
