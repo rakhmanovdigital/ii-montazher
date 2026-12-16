@@ -1,0 +1,30 @@
+# Проверка установки на чистых Mac, Windows и Linux (бесплатные машины GitHub).
+name: proverka
+on: [push, workflow_dispatch]
+jobs:
+  ustanovka:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mac / Linux
+        if: runner.os != 'Windows'
+        run: |
+          mkdir ii-otdel && cd ii-otdel
+          bash ../install.sh --bez-modeli
+          test -f .montazh/instrumenty.json
+          ~/.local/bin/uv run --python 3.12 --no-project .montazh/ustanovka.py --check | tee check.txt
+          ! grep -q "Не хватает" check.txt
+      - name: Linux — системные библиотеки браузера
+        if: runner.os == 'Linux'
+        run: sudo ii-otdel/.montazh/venv/bin/python -m playwright install-deps chromium || true
+      - name: Windows
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory ii-otdel | Out-Null; Set-Location ii-otdel
+          & ..\install.ps1 --bez-modeli
+          if (-not (Test-Path .montazh\instrumenty.json)) { exit 1 }
