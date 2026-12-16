@@ -462,9 +462,13 @@ def encode(ff: str, src: Path, raw: Path, info: dict, segs, out: Path, tmp: Path
                 "-pix_fmt", "yuv420p"]
         if info["prim"] == "bt709":
             venc += ["-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709"]
+    # ffmpeg 7+ читает граф из файла через «-/filter_complex», старые версии — через «-filter_complex_script»
+    ver = run([ff, "-hide_banner", "-version"]).stdout.decode("utf-8", "ignore")
+    mv = re.search(r"version\s+n?(\d+)", ver)
+    graf_opt = "-/filter_complex" if (mv and int(mv.group(1)) >= 7) else "-filter_complex_script"
     cmd = [ff, "-y", "-hide_banner", "-v", "error", "-stats",
            "-i", src, "-f", "f32le", "-ar", info["sr"], "-ac", info["ch"], "-i", raw,
-           "-filter_complex_script", gfile, "-map", "[v]", "-map", "[a]",
+           graf_opt, gfile, "-map", "[v]", "-map", "[a]",
            *venc, "-r", info["fps_str"], "-fps_mode", "cfr",
            "-c:a", "aac", "-b:a", "192k", "-map_metadata", "-1", "-movflags", "+faststart", "-shortest", out]
     r = subprocess.run([str(c) for c in cmd])
