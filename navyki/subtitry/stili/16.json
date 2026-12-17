@@ -1,0 +1,52 @@
+{
+  "nazvanie": "Розовая неоновая плашка",
+  "gruppa": "Плашки",
+  "dlya_chego": "бьюти, лайфстайл, женская аудитория",
+  "shrift": {
+    "semeystvo": "Montserrat",
+    "ves": 800,
+    "kursiv": false,
+    "registr": "kak_est",
+    "razmer": 66,
+    "mezhbukv": 0.0
+  },
+  "cvet": "#FFFFFF",
+  "obvodka": {
+    "tolschina": 0,
+    "cvet": "#000000"
+  },
+  "ten": {
+    "vkl": false
+  },
+  "plashka": {
+    "rezhim": "fraza",
+    "cvet": "#FF2D95",
+    "prozrachnost": 0.95,
+    "skruglenie": 18,
+    "otstup": [
+      8,
+      18
+    ]
+  },
+  "poziciya": {
+    "y": 0.7
+  },
+  "slova": {
+    "za_raz": 4,
+    "strok_max": 2,
+    "simvolov_v_stroke": 20,
+    "budushie": "vidny"
+  },
+  "podsvetka": {
+    "vkl": false
+  },
+  "akcent": {
+    "vkl": false
+  },
+  "poyavlenie": {
+    "tip": "pop",
+    "dlitelnost": 0.12,
+    "kazhdoe_slovo": false
+  },
+  "punktuaciya": "ubrat"
+}

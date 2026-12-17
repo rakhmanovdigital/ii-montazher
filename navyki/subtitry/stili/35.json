@@ -1,0 +1,45 @@
+{
+  "nazvanie": "Узкий капс с обводкой",
+  "gruppa": "Узкие и энергичные",
+  "dlya_chego": "игры, челленджи",
+  "shrift": {
+    "semeystvo": "Roboto Condensed",
+    "ves": 800,
+    "kursiv": false,
+    "registr": "upper",
+    "razmer": 84,
+    "mezhbukv": 0.0
+  },
+  "cvet": "#FFFFFF",
+  "obvodka": {
+    "tolschina": 4,
+    "cvet": "#000000"
+  },
+  "ten": {
+    "vkl": false
+  },
+  "plashka": {
+    "rezhim": "net"
+  },
+  "poziciya": {
+    "y": 0.7
+  },
+  "slova": {
+    "za_raz": 3,
+    "strok_max": 2,
+    "simvolov_v_stroke": 16,
+    "budushie": "vidny"
+  },
+  "podsvetka": {
+    "vkl": false
+  },
+  "akcent": {
+    "vkl": false
+  },
+  "poyavlenie": {
+    "tip": "pop",
+    "dlitelnost": 0.12,
+    "kazhdoe_slovo": false
+  },
+  "punktuaciya": "ubrat"
+}

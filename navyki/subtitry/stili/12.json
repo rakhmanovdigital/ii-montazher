@@ -1,0 +1,52 @@
+{
+  "nazvanie": "Белая плашка, чёрный текст",
+  "gruppa": "Плашки",
+  "dlya_chego": "чисто и читаемо, как в ТикТоке",
+  "shrift": {
+    "semeystvo": "Inter",
+    "ves": 700,
+    "kursiv": false,
+    "registr": "kak_est",
+    "razmer": 64,
+    "mezhbukv": 0.0
+  },
+  "cvet": "#111111",
+  "obvodka": {
+    "tolschina": 0,
+    "cvet": "#000000"
+  },
+  "ten": {
+    "vkl": false
+  },
+  "plashka": {
+    "rezhim": "stroka",
+    "cvet": "#FFFFFF",
+    "prozrachnost": 1.0,
+    "skruglenie": 10,
+    "otstup": [
+      8,
+      18
+    ]
+  },
+  "poziciya": {
+    "y": 0.7
+  },
+  "slova": {
+    "za_raz": 5,
+    "strok_max": 2,
+    "simvolov_v_stroke": 22,
+    "budushie": "vidny"
+  },
+  "podsvetka": {
+    "vkl": false
+  },
+  "akcent": {
+    "vkl": false
+  },
+  "poyavlenie": {
+    "tip": "pop",
+    "dlitelnost": 0.12,
+    "kazhdoe_slovo": false
+  },
+  "punktuaciya": "ubrat"
+}

@@ -1,0 +1,52 @@
+{
+  "nazvanie": "Голубой неон",
+  "gruppa": "Неон, код, мем",
+  "dlya_chego": "технологии, ночь, будущее",
+  "shrift": {
+    "semeystvo": "Unbounded",
+    "ves": 700,
+    "kursiv": false,
+    "registr": "kak_est",
+    "razmer": 72,
+    "mezhbukv": 0.0
+  },
+  "cvet": "#E8FDFF",
+  "obvodka": {
+    "tolschina": 0,
+    "cvet": "#000000"
+  },
+  "ten": {
+    "vkl": true,
+    "cvet": "rgba(0,229,255,0.95)",
+    "razmytie": 22,
+    "sdvig_y": 0
+  },
+  "plashka": {
+    "rezhim": "net"
+  },
+  "poziciya": {
+    "y": 0.7
+  },
+  "slova": {
+    "za_raz": 2,
+    "strok_max": 1,
+    "simvolov_v_stroke": 14,
+    "budushie": "vidny"
+  },
+  "podsvetka": {
+    "vkl": true,
+    "cvet": "#00E5FF",
+    "plashka": null,
+    "tekst_na_plashke": null,
+    "masshtab": 1.0
+  },
+  "akcent": {
+    "vkl": false
+  },
+  "poyavlenie": {
+    "tip": "pop",
+    "dlitelnost": 0.12,
+    "kazhdoe_slovo": false
+  },
+  "punktuaciya": "ubrat"
+}

@@ -1,0 +1,48 @@
+{
+  "nazvanie": "Крупно по центру экрана",
+  "gruppa": "Минимализм",
+  "dlya_chego": "ролики без лица, B-roll",
+  "shrift": {
+    "semeystvo": "Rubik",
+    "ves": 800,
+    "kursiv": false,
+    "registr": "kak_est",
+    "razmer": 84,
+    "mezhbukv": 0.0
+  },
+  "cvet": "#FFFFFF",
+  "obvodka": {
+    "tolschina": 0,
+    "cvet": "#000000"
+  },
+  "ten": {
+    "vkl": true,
+    "cvet": "rgba(0,0,0,0.55)",
+    "razmytie": 14,
+    "sdvig_y": 4
+  },
+  "plashka": {
+    "rezhim": "net"
+  },
+  "poziciya": {
+    "y": 0.5
+  },
+  "slova": {
+    "za_raz": 2,
+    "strok_max": 2,
+    "simvolov_v_stroke": 14,
+    "budushie": "vidny"
+  },
+  "podsvetka": {
+    "vkl": false
+  },
+  "akcent": {
+    "vkl": false
+  },
+  "poyavlenie": {
+    "tip": "pop",
+    "dlitelnost": 0.12,
+    "kazhdoe_slovo": false
+  },
+  "punktuaciya": "ubrat"
+}

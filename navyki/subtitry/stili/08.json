@@ -1,0 +1,52 @@
+{
+  "nazvanie": "Огромный капс, два слова",
+  "gruppa": "Жирные блогерские",
+  "dlya_chego": "хуки, первые 3 секунды",
+  "shrift": {
+    "semeystvo": "Unbounded",
+    "ves": 800,
+    "kursiv": false,
+    "registr": "upper",
+    "razmer": 84,
+    "mezhbukv": 0.0
+  },
+  "cvet": "#FFFFFF",
+  "obvodka": {
+    "tolschina": 0,
+    "cvet": "#000000"
+  },
+  "ten": {
+    "vkl": true,
+    "cvet": "rgba(0,0,0,0.55)",
+    "razmytie": 14,
+    "sdvig_y": 4
+  },
+  "plashka": {
+    "rezhim": "net"
+  },
+  "poziciya": {
+    "y": 0.7
+  },
+  "slova": {
+    "za_raz": 2,
+    "strok_max": 2,
+    "simvolov_v_stroke": 12,
+    "budushie": "vidny"
+  },
+  "podsvetka": {
+    "vkl": true,
+    "cvet": "#FFE14D",
+    "plashka": null,
+    "tekst_na_plashke": null,
+    "masshtab": 1.0
+  },
+  "akcent": {
+    "vkl": false
+  },
+  "poyavlenie": {
+    "tip": "pop",
+    "dlitelnost": 0.12,
+    "kazhdoe_slovo": false
+  },
+  "punktuaciya": "ubrat"
+}

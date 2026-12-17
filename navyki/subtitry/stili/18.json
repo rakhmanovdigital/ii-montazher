@@ -1,0 +1,52 @@
+{
+  "nazvanie": "Красная плашка под словом",
+  "gruppa": "Плашки",
+  "dlya_chego": "новости, срочно, острые темы",
+  "shrift": {
+    "semeystvo": "Rubik",
+    "ves": 800,
+    "kursiv": false,
+    "registr": "upper",
+    "razmer": 74,
+    "mezhbukv": 0.0
+  },
+  "cvet": "#FFFFFF",
+  "obvodka": {
+    "tolschina": 0,
+    "cvet": "#000000"
+  },
+  "ten": {
+    "vkl": true,
+    "cvet": "rgba(0,0,0,0.55)",
+    "razmytie": 14,
+    "sdvig_y": 4
+  },
+  "plashka": {
+    "rezhim": "net"
+  },
+  "poziciya": {
+    "y": 0.7
+  },
+  "slova": {
+    "za_raz": 3,
+    "strok_max": 2,
+    "simvolov_v_stroke": 18,
+    "budushie": "vidny"
+  },
+  "podsvetka": {
+    "vkl": true,
+    "cvet": "#FFFFFF",
+    "plashka": "#FF3B30",
+    "tekst_na_plashke": "#FFFFFF",
+    "masshtab": 1.0
+  },
+  "akcent": {
+    "vkl": false
+  },
+  "poyavlenie": {
+    "tip": "pop",
+    "dlitelnost": 0.12,
+    "kazhdoe_slovo": false
+  },
+  "punktuaciya": "ubrat"
+}

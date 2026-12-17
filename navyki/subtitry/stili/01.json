@@ -1,0 +1,48 @@
+{
+  "nazvanie": "Белый капс по одному слову",
+  "gruppa": "Жирные блогерские",
+  "dlya_chego": "быстрые рилсы, советы, мотивация",
+  "shrift": {
+    "semeystvo": "Montserrat",
+    "ves": 900,
+    "kursiv": false,
+    "registr": "upper",
+    "razmer": 92,
+    "mezhbukv": 0.0
+  },
+  "cvet": "#FFFFFF",
+  "obvodka": {
+    "tolschina": 0,
+    "cvet": "#000000"
+  },
+  "ten": {
+    "vkl": true,
+    "cvet": "rgba(0,0,0,0.55)",
+    "razmytie": 14,
+    "sdvig_y": 4
+  },
+  "plashka": {
+    "rezhim": "net"
+  },
+  "poziciya": {
+    "y": 0.7
+  },
+  "slova": {
+    "za_raz": 1,
+    "strok_max": 1,
+    "simvolov_v_stroke": 14,
+    "budushie": "vidny"
+  },
+  "podsvetka": {
+    "vkl": false
+  },
+  "akcent": {
+    "vkl": false
+  },
+  "poyavlenie": {
+    "tip": "pop",
+    "dlitelnost": 0.12,
+    "kazhdoe_slovo": false
+  },
+  "punktuaciya": "ubrat_vse"
+}

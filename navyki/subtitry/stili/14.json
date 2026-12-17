@@ -1,0 +1,52 @@
+{
+  "nazvanie": "Мягкая полупрозрачная плашка",
+  "gruppa": "Плашки",
+  "dlya_chego": "лайфстайл, спокойная подача",
+  "shrift": {
+    "semeystvo": "Manrope",
+    "ves": 700,
+    "kursiv": false,
+    "registr": "kak_est",
+    "razmer": 62,
+    "mezhbukv": 0.0
+  },
+  "cvet": "#FFFFFF",
+  "obvodka": {
+    "tolschina": 0,
+    "cvet": "#000000"
+  },
+  "ten": {
+    "vkl": false
+  },
+  "plashka": {
+    "rezhim": "fraza",
+    "cvet": "#000000",
+    "prozrachnost": 0.4,
+    "skruglenie": 22,
+    "otstup": [
+      8,
+      18
+    ]
+  },
+  "poziciya": {
+    "y": 0.7
+  },
+  "slova": {
+    "za_raz": 5,
+    "strok_max": 2,
+    "simvolov_v_stroke": 22,
+    "budushie": "vidny"
+  },
+  "podsvetka": {
+    "vkl": false
+  },
+  "akcent": {
+    "vkl": false
+  },
+  "poyavlenie": {
+    "tip": "fade",
+    "dlitelnost": 0.2,
+    "kazhdoe_slovo": false
+  },
+  "punktuaciya": "ubrat"
+}

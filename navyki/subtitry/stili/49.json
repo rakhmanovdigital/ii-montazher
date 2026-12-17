@@ -1,0 +1,48 @@
+{
+  "nazvanie": "Розовый неон",
+  "gruppa": "Неон, код, мем",
+  "dlya_chego": "вечеринки, музыка, бьюти",
+  "shrift": {
+    "semeystvo": "Montserrat",
+    "ves": 900,
+    "kursiv": false,
+    "registr": "upper",
+    "razmer": 76,
+    "mezhbukv": 0.0
+  },
+  "cvet": "#FFE6F4",
+  "obvodka": {
+    "tolschina": 0,
+    "cvet": "#000000"
+  },
+  "ten": {
+    "vkl": true,
+    "cvet": "rgba(255,45,149,0.95)",
+    "razmytie": 22,
+    "sdvig_y": 0
+  },
+  "plashka": {
+    "rezhim": "net"
+  },
+  "poziciya": {
+    "y": 0.7
+  },
+  "slova": {
+    "za_raz": 2,
+    "strok_max": 1,
+    "simvolov_v_stroke": 14,
+    "budushie": "vidny"
+  },
+  "podsvetka": {
+    "vkl": false
+  },
+  "akcent": {
+    "vkl": false
+  },
+  "poyavlenie": {
+    "tip": "pop",
+    "dlitelnost": 0.12,
+    "kazhdoe_slovo": false
+  },
+  "punktuaciya": "ubrat"
+}

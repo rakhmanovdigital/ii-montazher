@@ -1,0 +1,52 @@
+{
+  "nazvanie": "Каждое слово на своей плашке",
+  "gruppa": "Плашки",
+  "dlya_chego": "динамика, короткие фразы",
+  "shrift": {
+    "semeystvo": "Rubik",
+    "ves": 800,
+    "kursiv": false,
+    "registr": "upper",
+    "razmer": 70,
+    "mezhbukv": 0.0
+  },
+  "cvet": "#111111",
+  "obvodka": {
+    "tolschina": 0,
+    "cvet": "#000000"
+  },
+  "ten": {
+    "vkl": false
+  },
+  "plashka": {
+    "rezhim": "slovo",
+    "cvet": "#FFE14D",
+    "prozrachnost": 1.0,
+    "skruglenie": 10,
+    "otstup": [
+      8,
+      18
+    ]
+  },
+  "poziciya": {
+    "y": 0.7
+  },
+  "slova": {
+    "za_raz": 3,
+    "strok_max": 2,
+    "simvolov_v_stroke": 16,
+    "budushie": "vidny"
+  },
+  "podsvetka": {
+    "vkl": false
+  },
+  "akcent": {
+    "vkl": false
+  },
+  "poyavlenie": {
+    "tip": "pop",
+    "dlitelnost": 0.12,
+    "kazhdoe_slovo": false
+  },
+  "punktuaciya": "ubrat"
+}

@@ -32,8 +32,10 @@
 | Урок | Что написать Claude | Что появится |
 |---|---|---|
 | 2 | «установи склейщика» | навык **склейщик**: убирает паузы, «э-э» и неудачные дубли, склеивает без щелчков |
+| 3 | «установи субтитры» | навык **субтитры**: запоминает стиль по ролику-образцу и делает ваш так же; 50 готовых стилей в подарок |
+| 4 | «установи нарезчика» | навык **нарезчик**: из длинной записи — 5–10 коротких вертикальных роликов с сильным началом |
 
-**Урок 2:** напиши Claude «установи склейщика».
+Вставьте ссылку на этот репозиторий в Claude и напишите, что установить, — например «установи субтитры».
 
 ---
 
@@ -56,21 +58,33 @@
 6. Проверка позже: `uv run --python 3.12 --no-project .montazh/ustanovka.py --check`
    (uv лежит в `~/.local/bin/uv`, если его нет в PATH).
 
-## Для Claude: как установить навык (склейщик и другие)
+## Для Claude: как установить навык
 
-Тебя попросили «установи склейщика» (или другой навык из этого репозитория). Навыки лежат в папке `navyki/`.
+Тебя попросили установить навык из этого репозитория. Навыки лежат в папке `navyki/`:
+
+| Ученик пишет | Папка навыка | Урок |
+|---|---|---|
+| «установи склейщика» | `skleyka` | 2 |
+| «установи субтитры» | `subtitry` (вместе с папкой `stili/` — 50 готовых стилей) | 3 |
+| «установи нарезчика» | `narezka` (нужен и `skleyka` — поставь оба) | 4 |
+
 Площадка уже должна стоять (есть `.montazh/instrumenty.json`); нет — сначала поставь её, как выше.
 
-1. Скопируй папку навыка `navyki/skleyka` в `.claude/skills/skleyka/` папки ученика — файлы `SKILL.md` и `skleyka.py`:
+1. Скопируй папку навыка **целиком, со всеми вложенными папками** в `.claude/skills/<папка>/` папки ученика.
+   Ниже `<папка>` — имя из таблицы (`skleyka`, `subtitry`, `narezka`).
    - **Mac или Linux:**
-     `mkdir -p .claude/skills/skleyka && for f in SKILL.md skleyka.py; do curl -LsSf https://raw.githubusercontent.com/rakhmanovdigital/ii-montazher/main/navyki/skleyka/$f -o .claude/skills/skleyka/$f; done`
+     `t=$(mktemp -d) && curl -LsSf https://github.com/rakhmanovdigital/ii-montazher/archive/refs/heads/main.tar.gz | tar -xz -C "$t" && mkdir -p .claude/skills && rm -rf .claude/skills/<папка> && cp -R "$t/ii-montazher-main/navyki/<папка>" .claude/skills/`
    - **Windows (PowerShell):**
-     `New-Item -ItemType Directory -Force .claude\skills\skleyka | Out-Null; foreach ($f in 'SKILL.md','skleyka.py') { irm https://raw.githubusercontent.com/rakhmanovdigital/ii-montazher/main/navyki/skleyka/$f -OutFile .claude\skills\skleyka\$f }`
+     `$t = Join-Path $env:TEMP ("iim" + [guid]::NewGuid()); New-Item -ItemType Directory $t | Out-Null; irm https://github.com/rakhmanovdigital/ii-montazher/archive/refs/heads/main.zip -OutFile "$t\r.zip"; Expand-Archive "$t\r.zip" $t; New-Item -ItemType Directory -Force .claude\skills | Out-Null; Remove-Item -Recurse -Force .claude\skills\<папка> -ErrorAction SilentlyContinue; Copy-Item -Recurse "$t\ii-montazher-main\navyki\<папка>" .claude\skills\`
    - Если репозиторий уже скачан на компьютер — просто скопируй папку.
-2. Скажи ученику простыми словами, как пользоваться:
-   «Положи видео в папку „Исходники“ и напиши: „склей видео“ (или „убери паузы“, „вырежи дубли“).
-   Готовое появится в „Готовые видео“, рядом — отчёт: сколько было, сколько стало и что вырезано».
-3. Если в `.env` есть `DEEPGRAM_API_KEY` — склейщик расшифровывает через Deepgram, иначе бесплатно на компьютере.
+   - Свои стили, планы и ролики ученика лежат в «Референсах» и «Готовых видео», а не в папке навыка, — переустановка их не трогает.
+2. Прочитай `SKILL.md` установленного навыка и скажи ученику простыми словами, как им пользоваться. Например:
+   - **склейщик:** «Положи видео в „Исходники“ и напиши: „склей видео“ (или „убери паузы“, „вырежи дубли“).
+     Готовое появится в „Готовые видео“, рядом — отчёт: сколько было, сколько стало и что вырезано».
+   - **субтитры:** «Закинь в „Референсы“ 1–3 ролика, субтитры в которых нравятся (или пришли ссылку), и напиши:
+     „запомни стиль субтитров и сделай мой ролик так же“. Или открой „Референсы → Стили субтитров → katalog.html“ и назови номер».
+   - **нарезчик:** «Положи длинную запись в „Исходники“ и напиши: „нарежь на рилсы 5–10 роликов“».
+3. Если в `.env` есть `DEEPGRAM_API_KEY` — навыки расшифровывают через Deepgram, иначе бесплатно на компьютере.
 
 ## Лицензия
 MIT.

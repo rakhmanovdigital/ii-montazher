@@ -1,0 +1,52 @@
+{
+  "nazvanie": "Динамичный минимализм",
+  "gruppa": "Минимализм",
+  "dlya_chego": "тренд 2026: один цвет + один акцент",
+  "shrift": {
+    "semeystvo": "Golos Text",
+    "ves": 700,
+    "kursiv": false,
+    "registr": "kak_est",
+    "razmer": 70,
+    "mezhbukv": 0.0
+  },
+  "cvet": "#FFFFFF",
+  "obvodka": {
+    "tolschina": 0,
+    "cvet": "#000000"
+  },
+  "ten": {
+    "vkl": true,
+    "cvet": "rgba(0,0,0,0.55)",
+    "razmytie": 14,
+    "sdvig_y": 4
+  },
+  "plashka": {
+    "rezhim": "net"
+  },
+  "poziciya": {
+    "y": 0.7
+  },
+  "slova": {
+    "za_raz": 2,
+    "strok_max": 1,
+    "simvolov_v_stroke": 16,
+    "budushie": "vidny"
+  },
+  "podsvetka": {
+    "vkl": false
+  },
+  "akcent": {
+    "vkl": true,
+    "cvet": "#7CF29A",
+    "plashka": null,
+    "tekst_na_plashke": null,
+    "avto": "chisla"
+  },
+  "poyavlenie": {
+    "tip": "fade",
+    "dlitelnost": 0.2,
+    "kazhdoe_slovo": false
+  },
+  "punktuaciya": "ubrat"
+}

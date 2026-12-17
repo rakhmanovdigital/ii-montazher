@@ -1,0 +1,45 @@
+{
+  "nazvanie": "Белый с чёрной обводкой",
+  "gruppa": "Жирные блогерские",
+  "dlya_chego": "яркий или пёстрый фон",
+  "shrift": {
+    "semeystvo": "Rubik",
+    "ves": 800,
+    "kursiv": false,
+    "registr": "upper",
+    "razmer": 80,
+    "mezhbukv": 0.0
+  },
+  "cvet": "#FFFFFF",
+  "obvodka": {
+    "tolschina": 4,
+    "cvet": "#000000"
+  },
+  "ten": {
+    "vkl": false
+  },
+  "plashka": {
+    "rezhim": "net"
+  },
+  "poziciya": {
+    "y": 0.7
+  },
+  "slova": {
+    "za_raz": 2,
+    "strok_max": 1,
+    "simvolov_v_stroke": 14,
+    "budushie": "vidny"
+  },
+  "podsvetka": {
+    "vkl": false
+  },
+  "akcent": {
+    "vkl": false
+  },
+  "poyavlenie": {
+    "tip": "pop",
+    "dlitelnost": 0.12,
+    "kazhdoe_slovo": false
+  },
+  "punktuaciya": "ubrat"
+}

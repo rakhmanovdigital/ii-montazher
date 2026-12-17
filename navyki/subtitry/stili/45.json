@@ -1,0 +1,52 @@
+{
+  "nazvanie": "Код: зелёный на чёрном",
+  "gruppa": "Неон, код, мем",
+  "dlya_chego": "IT, нейросети, разработка",
+  "shrift": {
+    "semeystvo": "JetBrains Mono",
+    "ves": 700,
+    "kursiv": false,
+    "registr": "kak_est",
+    "razmer": 58,
+    "mezhbukv": 0.0
+  },
+  "cvet": "#3DFF7A",
+  "obvodka": {
+    "tolschina": 0,
+    "cvet": "#000000"
+  },
+  "ten": {
+    "vkl": false
+  },
+  "plashka": {
+    "rezhim": "fraza",
+    "cvet": "#000000",
+    "prozrachnost": 0.85,
+    "skruglenie": 8,
+    "otstup": [
+      8,
+      18
+    ]
+  },
+  "poziciya": {
+    "y": 0.7
+  },
+  "slova": {
+    "za_raz": 4,
+    "strok_max": 2,
+    "simvolov_v_stroke": 20,
+    "budushie": "vidny"
+  },
+  "podsvetka": {
+    "vkl": false
+  },
+  "akcent": {
+    "vkl": false
+  },
+  "poyavlenie": {
+    "tip": "net",
+    "dlitelnost": 0.12,
+    "kazhdoe_slovo": false
+  },
+  "punktuaciya": "ubrat"
+}

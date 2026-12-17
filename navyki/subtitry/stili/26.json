@@ -1,0 +1,52 @@
+{
+  "nazvanie": "Под подбородком",
+  "gruppa": "Минимализм",
+  "dlya_chego": "крупный план лица",
+  "shrift": {
+    "semeystvo": "Montserrat",
+    "ves": 800,
+    "kursiv": false,
+    "registr": "kak_est",
+    "razmer": 66,
+    "mezhbukv": 0.0
+  },
+  "cvet": "#FFFFFF",
+  "obvodka": {
+    "tolschina": 0,
+    "cvet": "#000000"
+  },
+  "ten": {
+    "vkl": true,
+    "cvet": "rgba(0,0,0,0.55)",
+    "razmytie": 14,
+    "sdvig_y": 4
+  },
+  "plashka": {
+    "rezhim": "net"
+  },
+  "poziciya": {
+    "y": 0.62
+  },
+  "slova": {
+    "za_raz": 3,
+    "strok_max": 2,
+    "simvolov_v_stroke": 18,
+    "budushie": "vidny"
+  },
+  "podsvetka": {
+    "vkl": true,
+    "cvet": "#FFE14D",
+    "plashka": null,
+    "tekst_na_plashke": null,
+    "masshtab": 1.0
+  },
+  "akcent": {
+    "vkl": false
+  },
+  "poyavlenie": {
+    "tip": "pop",
+    "dlitelnost": 0.12,
+    "kazhdoe_slovo": false
+  },
+  "punktuaciya": "ubrat"
+}

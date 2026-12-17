@@ -1,0 +1,48 @@
+{
+  "nazvanie": "Тонкий минимал",
+  "gruppa": "Минимализм",
+  "dlya_chego": "эстетичные ролики, бренд-стиль",
+  "shrift": {
+    "semeystvo": "Inter",
+    "ves": 600,
+    "kursiv": false,
+    "registr": "kak_est",
+    "razmer": 54,
+    "mezhbukv": 0.0
+  },
+  "cvet": "#FFFFFF",
+  "obvodka": {
+    "tolschina": 0,
+    "cvet": "#000000"
+  },
+  "ten": {
+    "vkl": true,
+    "cvet": "rgba(0,0,0,0.35)",
+    "razmytie": 10,
+    "sdvig_y": 2
+  },
+  "plashka": {
+    "rezhim": "net"
+  },
+  "poziciya": {
+    "y": 0.7
+  },
+  "slova": {
+    "za_raz": 6,
+    "strok_max": 2,
+    "simvolov_v_stroke": 24,
+    "budushie": "vidny"
+  },
+  "podsvetka": {
+    "vkl": false
+  },
+  "akcent": {
+    "vkl": false
+  },
+  "poyavlenie": {
+    "tip": "fade",
+    "dlitelnost": 0.2,
+    "kazhdoe_slovo": false
+  },
+  "punktuaciya": "ubrat"
+}

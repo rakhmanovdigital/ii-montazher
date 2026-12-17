@@ -1,0 +1,52 @@
+{
+  "nazvanie": "Цифры красным",
+  "gruppa": "Жирные блогерские",
+  "dlya_chego": "кейсы, деньги, результаты",
+  "shrift": {
+    "semeystvo": "Montserrat",
+    "ves": 800,
+    "kursiv": false,
+    "registr": "upper",
+    "razmer": 76,
+    "mezhbukv": 0.0
+  },
+  "cvet": "#FFFFFF",
+  "obvodka": {
+    "tolschina": 0,
+    "cvet": "#000000"
+  },
+  "ten": {
+    "vkl": true,
+    "cvet": "rgba(0,0,0,0.55)",
+    "razmytie": 14,
+    "sdvig_y": 4
+  },
+  "plashka": {
+    "rezhim": "net"
+  },
+  "poziciya": {
+    "y": 0.7
+  },
+  "slova": {
+    "za_raz": 3,
+    "strok_max": 2,
+    "simvolov_v_stroke": 18,
+    "budushie": "vidny"
+  },
+  "podsvetka": {
+    "vkl": false
+  },
+  "akcent": {
+    "vkl": true,
+    "cvet": "#FF3B30",
+    "plashka": null,
+    "tekst_na_plashke": null,
+    "avto": "chisla"
+  },
+  "poyavlenie": {
+    "tip": "pop",
+    "dlitelnost": 0.12,
+    "kazhdoe_slovo": false
+  },
+  "punktuaciya": "ubrat"
+}

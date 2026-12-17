@@ -1,0 +1,52 @@
+{
+  "nazvanie": "Плашка по строкам",
+  "gruppa": "Плашки",
+  "dlya_chego": "длинные фразы без потери читаемости",
+  "shrift": {
+    "semeystvo": "Golos Text",
+    "ves": 700,
+    "kursiv": false,
+    "registr": "kak_est",
+    "razmer": 64,
+    "mezhbukv": 0.0
+  },
+  "cvet": "#FFFFFF",
+  "obvodka": {
+    "tolschina": 0,
+    "cvet": "#000000"
+  },
+  "ten": {
+    "vkl": false
+  },
+  "plashka": {
+    "rezhim": "stroka",
+    "cvet": "#000000",
+    "prozrachnost": 0.8,
+    "skruglenie": 12,
+    "otstup": [
+      8,
+      18
+    ]
+  },
+  "poziciya": {
+    "y": 0.7
+  },
+  "slova": {
+    "za_raz": 6,
+    "strok_max": 2,
+    "simvolov_v_stroke": 22,
+    "budushie": "vidny"
+  },
+  "podsvetka": {
+    "vkl": false
+  },
+  "akcent": {
+    "vkl": false
+  },
+  "poyavlenie": {
+    "tip": "fade",
+    "dlitelnost": 0.2,
+    "kazhdoe_slovo": false
+  },
+  "punktuaciya": "ubrat"
+}

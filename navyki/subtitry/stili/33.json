@@ -1,0 +1,48 @@
+{
+  "nazvanie": "Документалка",
+  "gruppa": "Кино и дорого",
+  "dlya_chego": "репортаж, обзор, разбор",
+  "shrift": {
+    "semeystvo": "Oswald",
+    "ves": 500,
+    "kursiv": false,
+    "registr": "upper",
+    "razmer": 58,
+    "mezhbukv": 0.04
+  },
+  "cvet": "#FFFFFF",
+  "obvodka": {
+    "tolschina": 0,
+    "cvet": "#000000"
+  },
+  "ten": {
+    "vkl": true,
+    "cvet": "rgba(0,0,0,0.55)",
+    "razmytie": 14,
+    "sdvig_y": 4
+  },
+  "plashka": {
+    "rezhim": "net"
+  },
+  "poziciya": {
+    "y": 0.7
+  },
+  "slova": {
+    "za_raz": 6,
+    "strok_max": 2,
+    "simvolov_v_stroke": 26,
+    "budushie": "vidny"
+  },
+  "podsvetka": {
+    "vkl": false
+  },
+  "akcent": {
+    "vkl": false
+  },
+  "poyavlenie": {
+    "tip": "fade",
+    "dlitelnost": 0.2,
+    "kazhdoe_slovo": false
+  },
+  "punktuaciya": "ubrat"
+}
